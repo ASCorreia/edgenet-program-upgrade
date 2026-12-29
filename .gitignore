@@ -1,0 +1,7 @@
+node_modules
+target
+build
+.DS_Store
+
+# test-cluster secret: the seed of the ML-DSA-44 upgrade authority
+*-seed.json

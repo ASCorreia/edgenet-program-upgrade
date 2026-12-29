@@ -1,0 +1,22 @@
+{
+  "name": "edgenet-program-upgrade",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deploy and upgrade a Solana program with a post-quantum ML-DSA-44 upgrade authority on edgenet",
+  "scripts": {
+    "build": "./build.sh",
+    "demo": "node demo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solana/web3.js": "4.0.0-experimental-20261223183733"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

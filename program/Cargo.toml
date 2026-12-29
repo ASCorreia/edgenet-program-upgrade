@@ -1,0 +1,25 @@
+[package]
+name = "versioned"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+solana-program = "6.0.0"
+
+[features]
+# Build with `--features v2` to get the second version of the program.
+v2 = []
+custom-heap = []
+custom-panic = []
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1
+opt-level = "z"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }
